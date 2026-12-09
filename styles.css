@@ -1,0 +1,342 @@
+
+/* =================================
+   1. CONFIGURACIÓN GENERAL
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #100d18;
+    color: #f1e8d5;
+    min-height: 100vh;
+    background-image:
+        radial-gradient(circle at top, #302044 0%, transparent 45%),
+        linear-gradient(135deg, #100d18, #191323);
+}
+
+/* =================================
+   2. ENCABEZADO
+================================= */
+
+.header {
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 1px solid #80633c;
+    background: rgba(10, 8, 15, 0.7);
+}
+
+.header h1 {
+    color: #d8b56d;
+    font-size: 2.8rem;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+    text-shadow: 0 0 15px #9c733d;
+}
+
+.header p {
+    color: #b9a9ca;
+    font-size: 1rem;
+}
+
+/* =================================
+   3. CONTENEDOR PRINCIPAL
+================================= */
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+section h2 {
+    color: #d8b56d;
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+}
+
+/* =================================
+   4. TARJETAS
+================================= */
+
+.search-section,
+.weather-section,
+.history-section {
+    background: rgba(35, 27, 47, 0.9);
+    border: 1px solid #624d70;
+    border-radius: 14px;
+    padding: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+/* =================================
+   5. BUSCADOR
+================================= */
+
+#form-busqueda {
+    display: flex;
+    gap: 12px;
+}
+
+#input-ciudad {
+    flex: 1;
+    padding: 14px;
+    border: 1px solid #80633c;
+    border-radius: 8px;
+    background: #17111f;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+}
+
+#input-ciudad:focus {
+    border-color: #d8b56d;
+    box-shadow: 0 0 8px rgba(216, 181, 109, 0.3);
+}
+
+button {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#btn-buscar {
+    background: #a47b43;
+    color: #160f19;
+}
+
+#btn-buscar:hover {
+    background: #d8b56d;
+    transform: translateY(-2px);
+}
+
+/* =================================
+   6. MENSAJES Y RESULTADOS
+================================= */
+
+#mensaje {
+    margin-top: 15px;
+    color: #d8b56d;
+}
+
+#resultados-ciudades {
+    margin-top: 10px;
+}
+
+#resultados-ciudades button {
+    display: block;
+    width: 100%;
+    margin-top: 8px;
+    text-align: left;
+    background: #302440;
+    color: #f1e8d5;
+    border: 1px solid #624d70;
+}
+
+#resultados-ciudades button:hover {
+    background: #49345c;
+}
+
+/* =================================
+   7. INFORMACIÓN DEL CLIMA
+================================= */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.unit-selector {
+    display: flex;
+    gap: 5px;
+}
+
+.unit-selector button {
+    background: #302440;
+    color: #d8b56d;
+    padding: 9px 15px;
+    border: 1px solid #80633c;
+}
+
+.unit-selector button.active {
+    background: #a47b43;
+    color: #160f19;
+}
+
+.weather-card {
+    text-align: center;
+    padding: 30px 20px;
+    background: linear-gradient(145deg, #21182d, #17111f);
+    border: 1px solid #80633c;
+    border-radius: 12px;
+}
+
+.weather-card h3 {
+    font-size: 1.8rem;
+    color: #e5c889;
+}
+
+#fecha {
+    color: #b9a9ca;
+    margin-top: 8px;
+}
+
+.temperature {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+#icono-clima {
+    font-size: 3.5rem;
+}
+
+#temperatura {
+    font-size: 4rem;
+    color: #d8b56d;
+    font-weight: bold;
+}
+
+#descripcion {
+    color: #c7b8d6;
+    font-size: 1.1rem;
+}
+
+/* =================================
+   8. DETALLES METEOROLÓGICOS
+================================= */
+
+.weather-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.detail {
+    background: #302440;
+    border: 1px solid #624d70;
+    padding: 20px 10px;
+    border-radius: 10px;
+}
+
+.detail h4 {
+    color: #c4a76c;
+    margin-bottom: 10px;
+}
+
+.detail p {
+    font-size: 1.3rem;
+    color: #fff;
+}
+
+/* =================================
+   9. ALERTA TÉRMICA
+================================= */
+
+#alerta-termica {
+    margin-top: 20px;
+    padding: 12px;
+    border-radius: 8px;
+    color: #f1e8d5;
+}
+
+/* =================================
+   10. HISTORIAL
+================================= */
+
+#historial {
+    list-style: none;
+}
+
+#historial li {
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #302440;
+    border-left: 3px solid #d8b56d;
+    border-radius: 5px;
+    color: #eee2d0;
+}
+
+/* =================================
+   11. PIE DE PÁGINA
+================================= */
+
+.footer {
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #624d70;
+    color: #9c8cae;
+    margin-top: 50px;
+}
+
+/* =================================
+   12. DISEÑO RESPONSIVE
+================================= */
+
+@media (max-width: 600px) {
+
+    .header h1 {
+        font-size: 2rem;
+    }
+
+    .container {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    #form-busqueda {
+        flex-direction: column;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .weather-details {
+        grid-template-columns: 1fr;
+    }
+
+    #temperatura {
+        font-size: 3rem;
+    }
+
+    .search-section,
+    .weather-section,
+    .history-section {
+        padding: 18px;
+    }
+}
+/* Mensajes de error */
+#mensaje.mensaje-error {
+    background: rgba(139, 0, 0, 0.15);
+    border: 1px solid #a94442;
+    color: #ff8a8a;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Mensajes informativos */
+#mensaje.mensaje-info {
+    color: #d8b56d;
+    margin-top: 15px;
+    text-align: center;
+}
