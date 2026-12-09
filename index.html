@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulta el clima de diferentes ciudades.">
+    <title>Oráculo del Clima</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header">
+        <h1>Oráculo del Clima</h1>
+        <p>Descubre lo que el cielo tiene preparado para ti</p>
+    </header>
+
+    <main class="container">
+
+        <section class="search-section">
+            <h2>Consultar clima</h2>
+
+            <form id="form-busqueda">
+                <input
+                    type="text"
+                    id="input-ciudad"
+                    placeholder="Escribe una ciudad..."
+                    required
+                >
+                <button type="submit" id="btn-buscar">
+                    Buscar
+                </button>
+            </form>
+
+            <div id="mensaje" role="status"></div>
+            <div id="resultados-ciudades"></div>
+        </section>
+
+        <section class="weather-section">
+
+            <div class="section-heading">
+                <h2>Información meteorológica</h2>
+
+                <div class="unit-selector">
+                    <button id="unidad-celsius" class="active">
+                        °C
+                    </button>
+
+                    <button id="unidad-fahrenheit">
+                        °F
+                    </button>
+                </div>
+            </div>
+
+            <article id="tarjeta-clima" class="weather-card">
+
+                <h3 id="ciudad">Esperando consulta...</h3>
+
+                <p id="fecha"></p>
+
+                <div class="temperature">
+                    <span id="icono-clima">🌙</span>
+                    <span id="temperatura">--°</span>
+                </div>
+
+                <p id="descripcion">
+                    Consulta una ciudad para conocer su clima.
+                </p>
+
+                <div class="weather-details">
+
+                    <div class="detail">
+                        <h4>Humedad</h4>
+                        <p id="humedad">--%</p>
+                    </div>
+
+                    <div class="detail">
+                        <h4>Sensación térmica</h4>
+                        <p id="sensacion-termica">--°</p>
+                    </div>
+
+                    <div class="detail">
+                        <h4>Viento</h4>
+                        <p id="viento">-- km/h</p>
+                    </div>
+
+                </div>
+
+                <div id="alerta-termica"></div>
+
+            </article>
+        </section>
+
+        <section class="history-section">
+            <h2>Ciudades consultadas</h2>
+
+            <ul id="historial">
+                <li>Aún no hay consultas registradas.</li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>Oráculo del Clima | Proyecto de desarrollo web</p>
+    </footer>
+
+    <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
